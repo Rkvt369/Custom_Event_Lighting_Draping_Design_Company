@@ -22,7 +22,7 @@
             display: flex;
             align-items: center;
             padding: 130px 8% 100px;
-            background: linear-gradient(135deg, rgba(11, 13, 20, 0.92) 0%, rgba(11, 13, 20, 0.55) 100%), url('assets/images/13.png');
+            background: linear-gradient(135deg, rgba(11, 13, 20, 0.92) 0%, rgba(11, 13, 20, 0.55) 100%), url('assets/images/g1.jpg');
             background-size: cover;
             background-position: center;
             background-attachment: fixed;
@@ -423,27 +423,14 @@
     <!-- Navbar -->
     <nav class="navbar navbar-expand-xl navbar-custom">
         <div class="container">
-            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html" style="text-decoration: none;">
-                <svg width="38" height="38" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="25" cy="25" r="23" fill="#0B0D14" stroke="#D97706" stroke-width="2"/>
-                    <path d="M10 14C18 22 32 22 40 14" stroke="url(#nav_glow)" stroke-width="3" stroke-linecap="round"/>
-                    <path d="M25 8V18" stroke="#F59E0B" stroke-width="2"/>
-                    <circle cx="25" cy="27" r="9" fill="url(#nav_bulb)"/>
-                    <path d="M21 27L25 21L29 27" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    <circle cx="25" cy="27" r="3" fill="#FFFFFF"/>
-                    <path d="M12 38C18 34 32 34 38 38" stroke="url(#nav_glow)" stroke-width="2" stroke-linecap="round"/>
-                    <defs>
-                        <linearGradient id="nav_glow" x1="10" y1="14" x2="40" y2="38" gradientUnits="userSpaceOnUse">
-                            <stop stop-color="#D97706"/>
-                            <stop offset="1" stop-color="#F59E0B"/>
-                        </linearGradient>
-                        <radialGradient id="nav_bulb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(25 27) rotate(90) scale(10)">
-                            <stop stop-color="#F59E0B"/>
-                            <stop offset="1" stop-color="#D97706"/>
-                        </radialGradient>
-                    </defs>
-                </svg>
-                <span class="fs-4 fw-bolder mb-0" style="color: var(--sunflower-yellow); letter-spacing: -0.5px; font-family: 'Cormorant Garamond', serif;">Lumina<span style="color: var(--sky-orange);">Drape</span></span>
+            <a class="navbar-brand" href="index.html">
+                <span class="brand-icon-wrapper">
+                    <img src="assets/images/favicon.svg" alt="LuminaDrape Luxury Event Lighting & Draping" width="40" height="40">
+                </span>
+                <span class="brand-text-block">
+                    <span class="brand-title">Lumina<span class="brand-accent">Drape</span></span>
+                    <span class="brand-tagline">Lighting & Draping</span>
+                </span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
@@ -492,7 +479,7 @@
                 <div class="col-lg-5 mt-5 mt-lg-0">
                     <div class="hero-graphic">
                         <div class="hero-frame-wrap">
-                            <img src="assets/images/13.png" alt="Ambient Event Uplighting" class="hero-img-main">
+                            <img src="assets/images/g2.jpg" alt="Ambient Event Uplighting" class="hero-img-main">
                         </div>
                         <div class="hero-float-badge float-badge-1">
                             <i class="bi bi-stars"></i>
@@ -514,104 +501,340 @@
         </div>
     </header>
 
-    <!-- Premium Signature Finishes Section -->
+    <!-- Section 1: Visual Layout Artistry & Signature Finishes -->
     <section class="section-padding position-relative" style="background: var(--card-bg); overflow: hidden;">
         <div class="container position-relative z-index-1">
             <div class="row align-items-center g-5">
                 <div class="col-lg-5 text-center text-md-start">
                     <div class="section-title mb-4 text-start">
-                        <span class="fw-bold text-uppercase" style="color: var(--sunflower-yellow); letter-spacing: 2px;">Visual Layout Artistry</span>
-                        <h2 class="display-4 fw-bolder text-main lh-sm mt-2 mb-4">Mastering the Art of Event Mood Lighting</h2>
+                        <span class="badge bg-warning text-dark font-monospace fw-bold px-3 py-1 rounded-pill mb-2">Atmospheric Architecture</span>
+                        <h2 class="display-4 fw-bolder text-main lh-sm mt-2 mb-3">Mastering the Art of Event Mood Lighting</h2>
                     </div>
                     <p class="lead text-muted mb-4 mx-auto mx-md-0" style="max-width: 600px;">
                         We don't just illuminate rooms; we engineer unforgettable visual experiences. From strategic fixture placement to precise color temperature selection, our process guarantees breathtaking event photos.
                     </p>
                     <ul class="list-unstyled mb-5 d-inline-block text-start mx-auto">
                         <li class="d-flex align-items-center mb-3">
-                            <div class="icon-circle text-white me-3 d-flex align-items-center justify-content-center shadow-sm" style="width: 45px; height: 45px; border-radius: 50%; background: var(--sunflower-yellow);">
-                                <i class="bi bi-lightbulb-fill"></i>
+                            <div class="icon-circle text-dark me-3 d-flex align-items-center justify-content-center shadow-sm" style="width: 45px; height: 45px; border-radius: 50%; background: var(--sunflower-yellow);">
+                                <i class="bi bi-lightbulb-fill fs-5"></i>
                             </div>
                             <span class="fw-bold fs-5 text-main" style="font-family: var(--font-heading);">Wireless Smart Scene Dimming</span>
                         </li>
                         <li class="d-flex align-items-center mb-3">
                             <div class="icon-circle text-white me-3 d-flex align-items-center justify-content-center shadow-sm" style="width: 45px; height: 45px; border-radius: 50%; background: var(--sky-orange);">
-                                <i class="bi bi-layers-fill"></i>
+                                <i class="bi bi-layers-fill fs-5"></i>
                             </div>
                             <span class="fw-bold fs-5 text-main" style="font-family: var(--font-heading);">Flame-Retardant Fabric Tailoring</span>
                         </li>
                         <li class="d-flex align-items-center">
-                            <div class="icon-circle text-white me-3 d-flex align-items-center justify-content-center shadow-sm" style="width: 45px; height: 45px; border-radius: 50%; background: var(--sunflower-yellow);">
-                                <i class="bi bi-shield-check"></i>
+                            <div class="icon-circle text-dark me-3 d-flex align-items-center justify-content-center shadow-sm" style="width: 45px; height: 45px; border-radius: 50%; background: var(--sunflower-yellow);">
+                                <i class="bi bi-shield-check fs-5"></i>
                             </div>
                             <span class="fw-bold fs-5 text-main" style="font-family: var(--font-heading);">White-Glove Rigging & Teardown</span>
                         </li>
                     </ul>
-                    <div>
-                        <a href="about.html" class="btn btn-project btn-primary-fest rounded-pill px-5 py-3 fs-6 shadow-lg">Discover Our Artisans</a>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="about.html" class="btn btn-project btn-primary-fest rounded-pill px-4 px-md-5 py-3 fs-6 shadow-lg">Discover Our Artisans</a>
+                        <a href="quote.html" class="btn btn-project btn-outline-fest rounded-pill px-4 py-3 fs-6">Enquire Date</a>
                     </div>
                 </div>
                 
                 <div class="col-lg-7">
-                    <div class="text-center text-lg-end">
-                        <img src="assets/images/14.png" class="img-fluid rounded-4 shadow-lg" alt="Luxury Ceiling Draping & Lights">
+                    <div class="position-relative">
+                        <img src="assets/images/g3.jpg" class="img-fluid rounded-5 shadow-lg w-100" alt="Luxury Ceiling Draping & Lights" style="max-height: 480px; object-fit: cover;">
+                        <div class="position-absolute bottom-0 start-0 m-4 p-3 rounded-4 border d-none d-sm-flex align-items-center gap-3" style="background: rgba(11, 13, 20, 0.85); backdrop-filter: blur(10px); border-color: rgba(245, 158, 11, 0.4) !important;">
+                            <i class="bi bi-patch-check-fill text-warning fs-3"></i>
+                            <div>
+                                <h6 class="text-white mb-0 fw-bold">Grand Ballroom Standard</h6>
+                                <small class="text-white-50">100% Wireless DMX & NFPA 701 Certified</small>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Section 2: Rigging & Chandelier Setup -->
+    <!-- Section 2: Complete Event Services Overview Grid (6 Services with Clear CTAs) -->
     <section class="section-padding" style="background: var(--secondary-bg);">
         <div class="container">
-            <div class="row align-items-center flex-lg-row-reverse">
+            <div class="section-title text-center mb-5">
+                <span class="badge bg-warning text-dark px-3 py-2 rounded-pill font-monospace text-uppercase mb-2" style="letter-spacing: 1.5px;">Comprehensive Offerings</span>
+                <h2 class="display-5 fw-bolder text-main">Core Event Lighting & Draping Services</h2>
+                <p class="text-muted lead mt-2 mx-auto" style="max-width: 700px;">Every event space is uniquely transformed with curated lighting layers, custom-tailored fabrics, and certified overhead rigging.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Service 1: Perimeter Uplighting -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card h-100 d-flex flex-column rounded-4 p-4 shadow-sm border" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                        <div class="rounded-4 overflow-hidden mb-4 position-relative" style="height: 220px;">
+                            <img src="assets/images/n9.jpg" class="w-100 h-100 object-fit-cover" alt="Wireless RGBAW Perimeter Uplighting">
+                            <span class="position-absolute top-0 end-0 m-3 badge bg-warning text-dark px-3 py-1 rounded-pill font-monospace fw-bold">UPLIGHTING</span>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2" style="font-family: var(--font-heading);">Wireless Perimeter Uplighting</h4>
+                        <p class="text-muted small flex-grow-1">High-output RGBAW wireless fixtures tuned to your exact color palette. Highlight historic masonry, ballrooms, and drapery without trailing power cables.</p>
+                        <div class="pt-3 border-top d-flex align-items-center justify-content-between mt-auto" style="border-color: var(--border-color) !important;">
+                            <span class="fw-bold text-warning font-monospace">From $450</span>
+                            <a href="quote.html" class="btn btn-sm btn-project btn-outline-fest rounded-pill px-3 py-2">Enquire Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2: Ceiling Draping -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card h-100 d-flex flex-column rounded-4 p-4 shadow-sm border" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                        <div class="rounded-4 overflow-hidden mb-4 position-relative" style="height: 220px;">
+                            <img src="assets/images/n7.jpg" class="w-100 h-100 object-fit-cover" alt="Ceiling Fabric Canopy">
+                            <span class="position-absolute top-0 end-0 m-3 badge bg-warning text-dark px-3 py-1 rounded-pill font-monospace fw-bold">DRAPERY</span>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2" style="font-family: var(--font-heading);">Ceiling Silk & Chiffon Draping</h4>
+                        <p class="text-muted small flex-grow-1">Romantic swooping canopies using certified IFR sheer chiffon, velvet, and warm starlight fairy lights that soften high ceilings and cold rafters.</p>
+                        <div class="pt-3 border-top d-flex align-items-center justify-content-between mt-auto" style="border-color: var(--border-color) !important;">
+                            <span class="fw-bold text-warning font-monospace">From $750</span>
+                            <a href="quote.html" class="btn btn-sm btn-project btn-outline-fest rounded-pill px-3 py-2">Enquire Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3: Crystal Chandeliers -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card h-100 d-flex flex-column rounded-4 p-4 shadow-sm border" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                        <div class="rounded-4 overflow-hidden mb-4 position-relative" style="height: 220px;">
+                            <img src="assets/images/n8.jpg" class="w-100 h-100 object-fit-cover" alt="Vintage Crystal Chandeliers">
+                            <span class="position-absolute top-0 end-0 m-3 badge bg-warning text-dark px-3 py-1 rounded-pill font-monospace fw-bold">CHANDELIERS</span>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2" style="font-family: var(--font-heading);">Vintage Crystal Chandeliers</h4>
+                        <p class="text-muted small flex-grow-1">Hand-cut crystal, modern brass, and tiered glass statement chandeliers safely suspended over dance floors, head tables, and ceremony altars.</p>
+                        <div class="pt-3 border-top d-flex align-items-center justify-content-between mt-auto" style="border-color: var(--border-color) !important;">
+                            <span class="fw-bold text-warning font-monospace">From $450</span>
+                            <a href="quote.html" class="btn btn-sm btn-project btn-outline-fest rounded-pill px-3 py-2">Enquire Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4: Monogram Gobo Projection -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card h-100 d-flex flex-column rounded-4 p-4 shadow-sm border" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                        <div class="rounded-4 overflow-hidden mb-4 position-relative" style="height: 220px;">
+                            <img src="assets/images/n16.jpg" class="w-100 h-100 object-fit-cover" alt="Custom Monogram Gobo Projection">
+                            <span class="position-absolute top-0 end-0 m-3 badge bg-warning text-dark px-3 py-1 rounded-pill font-monospace fw-bold">GOBOS</span>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2" style="font-family: var(--font-heading);">Custom Monogram Gobo Projection</h4>
+                        <p class="text-muted small flex-grow-1">Laser-etched high-definition glass gobos projecting couple initials, wedding emblems, or corporate brand crests across walls and polished dance floors.</p>
+                        <div class="pt-3 border-top d-flex align-items-center justify-content-between mt-auto" style="border-color: var(--border-color) !important;">
+                            <span class="fw-bold text-warning font-monospace">From $300</span>
+                            <a href="quote.html" class="btn btn-sm btn-project btn-outline-fest rounded-pill px-3 py-2">Enquire Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5: Pin-Spotting & Table Focus -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card h-100 d-flex flex-column rounded-4 p-4 shadow-sm border" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                        <div class="rounded-4 overflow-hidden mb-4 position-relative" style="height: 220px;">
+                            <img src="assets/images/n11.jpg" class="w-100 h-100 object-fit-cover" alt="Floral Centerpiece Pin-Spotting">
+                            <span class="position-absolute top-0 end-0 m-3 badge bg-warning text-dark px-3 py-1 rounded-pill font-monospace fw-bold">PIN-SPOTS</span>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2" style="font-family: var(--font-heading);">Floral Centerpiece Pin-Spotting</h4>
+                        <p class="text-muted small flex-grow-1">Narrow-beam warm white illumination highlighting elevated floral installations, luxury wedding cakes, and head tables without flooding guest seating.</p>
+                        <div class="pt-3 border-top d-flex align-items-center justify-content-between mt-auto" style="border-color: var(--border-color) !important;">
+                            <span class="fw-bold text-warning font-monospace">From $350</span>
+                            <a href="quote.html" class="btn btn-sm btn-project btn-outline-fest rounded-pill px-3 py-2">Enquire Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6: Outdoor Bistro & Festoon Strings -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card h-100 d-flex flex-column rounded-4 p-4 shadow-sm border" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                        <div class="rounded-4 overflow-hidden mb-4 position-relative" style="height: 220px;">
+                            <img src="assets/images/n10.jpg" class="w-100 h-100 object-fit-cover" alt="Outdoor Festoon & Bistro String Lighting">
+                            <span class="position-absolute top-0 end-0 m-3 badge bg-warning text-dark px-3 py-1 rounded-pill font-monospace fw-bold">FESTOON</span>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2" style="font-family: var(--font-heading);">Outdoor Festoon & Bistro Lighting</h4>
+                        <p class="text-muted small flex-grow-1">Commercial Edison filament string lighting crisscrossed over courtyards, vineyard terraces, and cocktail lawns with dimming control for late-night ambiance.</p>
+                        <div class="pt-3 border-top d-flex align-items-center justify-content-between mt-auto" style="border-color: var(--border-color) !important;">
+                            <span class="fw-bold text-warning font-monospace">From $400</span>
+                            <a href="quote.html" class="btn btn-sm btn-project btn-outline-fest rounded-pill px-3 py-2">Enquire Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="services.html" class="btn btn-project btn-primary-fest rounded-pill px-5 py-3 fw-bold">View Detailed Services Guide <i class="bi bi-arrow-right ms-2"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Statement Rigging & Chandelier Showcase -->
+    <section class="section-padding position-relative" style="background: var(--card-bg);">
+        <div class="container">
+            <div class="row align-items-center flex-lg-row-reverse g-5">
                 <div class="col-lg-6 text-center mb-4 mb-lg-0">
-                    <img src="assets/images/15.png" class="img-fluid rounded-5 shadow-lg mx-auto" alt="Chandelier Rental Setup">
+                    <div class="position-relative">
+                        <img src="assets/images/19.png" class="img-fluid rounded-5 shadow-lg mx-auto w-100" alt="Chandelier Rental Setup" style="max-height: 440px; object-fit: cover;">
+                        <div class="position-absolute top-0 start-0 m-3 badge bg-warning text-dark px-3 py-2 rounded-pill font-monospace fw-bold shadow">
+                            ENGINEERED OVERHEAD RIGGING
+                        </div>
+                    </div>
                 </div>
                 <div class="col-lg-6 pe-lg-5 text-center text-lg-start">
                     <div class="section-title text-center text-lg-start mb-4">
-                        <span style="color: var(--sunflower-yellow);">Statement Lighting</span>
-                        <h2>Vintage & Modern Crystal Chandeliers</h2>
+                        <span class="badge bg-warning text-dark px-3 py-1 rounded-pill font-monospace fw-bold mb-2">Statement Focal Point</span>
+                        <h2 class="display-5 fw-bolder text-main">Vintage & Modern Crystal Chandeliers</h2>
                     </div>
-                    <p class="lead text-muted mb-4">Elevate your venue with handcrafted crystal chandelier installations hung over dance floors, head tables, and ceremony altars.</p>
-                    <a href="services.html" class="btn btn-project btn-primary-fest text-white mt-3 mx-auto mx-lg-0">Explore Chandelier Collection</a>
+                    <p class="lead text-muted mb-4">Elevate your venue with handcrafted crystal chandelier installations hung over dance floors, head tables, and ceremony altars with double-redundant aircraft safety rigging.</p>
+                    <div class="row g-3 mb-4 text-start">
+                        <div class="col-sm-6">
+                            <div class="p-3 rounded-4 border" style="background: var(--secondary-bg); border-color: var(--border-color) !important;">
+                                <h6 class="text-warning fw-bold mb-1"><i class="bi bi-award-fill me-1"></i> Austrian Crystals</h6>
+                                <small class="text-muted">Hand-faceted precision prisms that disperse warm ambient light.</small>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="p-3 rounded-4 border" style="background: var(--secondary-bg); border-color: var(--border-color) !important;">
+                                <h6 class="text-warning fw-bold mb-1"><i class="bi bi-sliders me-1"></i> Wireless Dimming</h6>
+                                <small class="text-muted">Smooth 0–100% transitions calibrated for event photography.</small>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="services.html#chandeliers" class="btn btn-project btn-primary-fest rounded-pill px-4 py-3 fw-bold">Explore Chandelier Collection</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Section 3: Feature Blocks -->
-    <section class="section-padding" style="background: var(--card-bg);">
+    <!-- Section 4: Why Choose LuminaDrape (Trust Pillars & Metrics) -->
+    <section class="section-padding position-relative" style="background: var(--secondary-bg);">
         <div class="container">
             <div class="section-title text-center mb-5">
-                <span style="color: var(--sunflower-yellow);">The LuminaDrape Standard</span>
-                <h2>Crafting Magical Event Spaces</h2>
+                <span class="badge bg-warning text-dark px-3 py-2 rounded-pill font-monospace text-uppercase mb-2" style="letter-spacing: 1.5px;">The LuminaDrape Standard</span>
+                <h2 class="display-5 fw-bolder text-main">Why Premier Venues & Planners Choose Us</h2>
+                <p class="text-muted lead mt-2 mx-auto" style="max-width: 680px;">With over a decade of technical excellence, we turn empty spaces into cohesive, picture-perfect environments.</p>
             </div>
-            <div class="feature-block">
-                <div class="feature-image-side">
-                    <img src="assets/images/16.png" alt="Wall & Column Uplighting">
+
+            <!-- Stats Bar -->
+            <div class="row g-4 text-center mb-5">
+                <div class="col-6 col-md-3">
+                    <div class="p-4 rounded-4 border" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                        <h2 class="display-4 fw-bolder text-warning mb-1" style="font-family: var(--font-heading);">650+</h2>
+                        <span class="text-muted small text-uppercase fw-bold">Events Illuminated</span>
+                    </div>
                 </div>
-                <div class="feature-text-side">
-                    <span class="feature-tag">Perimeter Atmosphere</span>
-                    <h3 class="feature-title">Dynamic RGBAW LED Uplighting</h3>
-                    <p class="feature-desc">Custom programmed wall washes that match your exact floral and linen palette. Seamlessly transition from romantic candlelight dinner tones to vibrant party pulses during dancing.</p>
-                    <a href="quote.html" class="btn btn-project btn-outline-fest">Get Uplighting Quote</a>
+                <div class="col-6 col-md-3">
+                    <div class="p-4 rounded-4 border" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                        <h2 class="display-4 fw-bolder text-warning mb-1" style="font-family: var(--font-heading);">100%</h2>
+                        <span class="text-muted small text-uppercase fw-bold">Safety Certified</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-4 rounded-4 border" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                        <h2 class="display-4 fw-bolder text-warning mb-1" style="font-family: var(--font-heading);">45+</h2>
+                        <span class="text-muted small text-uppercase fw-bold">Partner Venues</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-4 rounded-4 border" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                        <h2 class="display-4 fw-bolder text-warning mb-1" style="font-family: var(--font-heading);">5.0★</h2>
+                        <span class="text-muted small text-uppercase fw-bold">Client Reviews</span>
+                    </div>
                 </div>
             </div>
-            <div class="feature-block">
-                <div class="feature-image-side">
-                    <img src="assets/images/17.png" alt="Ceiling Fabric Canopy">
+
+            <!-- Trust Pillars Grid -->
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="p-4 rounded-4 h-100 border text-center text-md-start" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                        <div class="d-inline-flex p-3 rounded-circle text-warning mb-3" style="background: rgba(245, 158, 11, 0.12); font-size: 1.75rem;">
+                            <i class="bi bi-wifi"></i>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2">Zero-Cable Wireless Freedom</h4>
+                        <p class="text-muted small mb-0">No ugly taped cables or power trip hazards in your guest photos. All our primary RGBAW perimeter fixtures run on high-capacity internal lithium batteries.</p>
+                    </div>
                 </div>
-                <div class="feature-text-side">
-                    <span class="feature-tag">Ceiling & Backdrop Fabrics</span>
-                    <h3 class="feature-title">Custom Fabric Ceiling Canopy</h3>
-                    <p class="feature-desc">Soft sheer chiffon drapes sweeping gracefully across venue rafters, accented by warm fairy lights to soften cold ceiling beams and add romantic depth.</p>
-                    <a href="quote.html" class="btn btn-project btn-outline-fest">Get Draping Quote</a>
+                <div class="col-md-4">
+                    <div class="p-4 rounded-4 h-100 border text-center text-md-start" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                        <div class="d-inline-flex p-3 rounded-circle text-warning mb-3" style="background: rgba(245, 158, 11, 0.12); font-size: 1.75rem;">
+                            <i class="bi bi-shield-lock-fill"></i>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2">NFPA 701 Fire Certification</h4>
+                        <p class="text-muted small mb-0">Every yard of sheer chiffon, velvet backdrop, and silk swag is tested and certified flame-retardant, fulfilling strict venue and local fire marshal requirements.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 rounded-4 h-100 border text-center text-md-start" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                        <div class="d-inline-flex p-3 rounded-circle text-warning mb-3" style="background: rgba(245, 158, 11, 0.12); font-size: 1.75rem;">
+                            <i class="bi bi-person-badge"></i>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2">Dedicated On-Site Technician</h4>
+                        <p class="text-muted small mb-0">A certified lighting technician oversees your event on-site, transitioning light levels seamlessly from romantic dinner candlelight to vibrant dance party beats.</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Unique Section: Interactive Package Customizer & Budget Estimator -->
+    <!-- Section 5: Real Event Transformations (Testimonials & Showcase) -->
+    <section class="section-padding position-relative" style="background: var(--card-bg);">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <span class="badge bg-warning text-dark px-3 py-2 rounded-pill font-monospace text-uppercase mb-2" style="letter-spacing: 1.5px;">Client Praise</span>
+                <h2 class="display-5 fw-bolder text-main">What Wedding Couples & Event Planners Say</h2>
+                <p class="text-muted lead mt-2 mx-auto" style="max-width: 650px;">Read verified feedback from clients who trusted LuminaDrape to craft their milestone atmospheres.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="p-4 rounded-4 border h-100 d-flex flex-column" style="background: var(--secondary-bg); border-color: var(--border-color) !important;">
+                        <div class="text-warning mb-3 fs-5">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="text-muted small flex-grow-1">"The ceiling chiffon canopy and crystal chandeliers completely transformed our historic estate ballroom. Our guests could not stop taking photos under the glow. Worth every penny!"</p>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top" style="border-color: var(--border-color) !important;">
+                            <div>
+                                <h6 class="text-main fw-bold mb-0">Sophia & Ethan R.</h6>
+                                <small class="text-muted">Wedding at Belle Meade Estate</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="p-4 rounded-4 border h-100 d-flex flex-column" style="background: var(--secondary-bg); border-color: var(--border-color) !important;">
+                        <div class="text-warning mb-3 fs-5">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="text-muted small flex-grow-1">"As a luxury wedding planner, I rely on LuminaDrape for zero-fail lighting. Their wireless DMX transitions between speeches and dancing are seamless and videography-friendly."</p>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top" style="border-color: var(--border-color) !important;">
+                            <div>
+                                <h6 class="text-main fw-bold mb-0">Victoria Bennett</h6>
+                                <small class="text-muted">Lead Planner, Couture Galas</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mx-auto">
+                    <div class="p-4 rounded-4 border h-100 d-flex flex-column" style="background: var(--secondary-bg); border-color: var(--border-color) !important;">
+                        <div class="text-warning mb-3 fs-5">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="text-muted small flex-grow-1">"The monogram gobo and column uplighting created a grand gala feel that made our annual donor gala look like a million-dollar production. Absolutely recommend."</p>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top" style="border-color: var(--border-color) !important;">
+                            <div>
+                                <h6 class="text-main fw-bold mb-0">Marcus Vance</h6>
+                                <small class="text-muted">Children's Foundation Gala Director</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Interactive Package Customizer & Budget Estimator -->
     <section class="section-padding overflow-hidden position-relative" style="background: linear-gradient(135deg, #0b0d14 0%, #171a26 100%); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
         <div class="container position-relative z-1">
             <div class="section-title text-center mb-5">
@@ -702,7 +925,7 @@
                 <!-- Instant Estimate Card -->
                 <div class="col-lg-5">
                     <div class="p-4 p-md-5 rounded-5 text-center position-relative overflow-hidden shadow-lg" style="background: var(--card-bg); border: 1px solid var(--sunflower-yellow);">
-                        <span class="badge bg-warning text-dark px-3 py-2 rounded-pill font-monospace text-uppercase fw-bold mb-3" >ESTIMATED INVESTMENT</span>
+                        <span class="badge bg-warning text-dark px-3 py-2 rounded-pill font-monospace text-uppercase fw-bold mb-3">ESTIMATED INVESTMENT</span>
                         
                         <div class="my-4">
                             <span class="text-muted small d-block">Estimated All-Inclusive Package</span>
@@ -766,33 +989,39 @@
         </script>
     </section>
 
+    <!-- Section 7: Final Booking Consultation & Event Date Reservation CTA -->
+    <section class="section-padding position-relative" style="background: var(--card-bg);">
+        <div class="container">
+            <div class="p-4 p-md-5 rounded-5 border position-relative overflow-hidden shadow-lg" style="background: linear-gradient(135deg, rgba(217, 119, 6, 0.12) 0%, rgba(11, 13, 20, 0.95) 100%), var(--secondary-bg); border-color: rgba(245, 158, 11, 0.3) !important;">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-8 text-center text-lg-start">
+                        <span class="badge bg-warning text-dark font-monospace fw-bold px-3 py-1 rounded-pill mb-2">LIMITED EVENT DATES PER SEASON</span>
+                        <h2 class="display-5 fw-bolder text-white mb-2" style="font-family: var(--font-heading);">Schedule Your 1-on-1 Venue Lighting Design Consultation</h2>
+                        <p class="text-white-50 lead mb-0">We take on a limited number of events each weekend to guarantee white-glove setup and dedicated on-site monitoring.</p>
+                    </div>
+                    <div class="col-lg-4 text-center text-lg-end">
+                        <div class="d-flex flex-column gap-2">
+                            <a href="quote.html" class="btn btn-project btn-primary-fest rounded-pill px-4 py-3 fw-bold fs-6 shadow">Check Date Availability</a>
+                            <a href="contact.html" class="btn btn-outline-fest rounded-pill px-4 py-3 fw-semibold text-white">Speak With a Designer</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Footer -->
     <footer>
         <div class="container">
             <div class="row g-5">
                 <div class="col-lg-4">
-                    <a class="footer-logo d-flex align-items-center gap-2 mb-3" href="index.html" style="text-decoration: none;">
-                        <svg width="36" height="36" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <circle cx="25" cy="25" r="23" fill="#0B0D14" stroke="#D97706" stroke-width="2"/>
-                        <path d="M10 14C18 22 32 22 40 14" stroke="url(#foot_glow)" stroke-width="3" stroke-linecap="round"/>
-                        <path d="M25 8V18" stroke="#F59E0B" stroke-width="2"/>
-                        <circle cx="25" cy="27" r="9" fill="url(#foot_bulb)"/>
-                        <path d="M21 27L25 21L29 27" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        <circle cx="25" cy="27" r="3" fill="#FFFFFF"/>
-                        <path d="M12 38C18 34 32 34 38 38" stroke="url(#foot_glow)" stroke-width="2" stroke-linecap="round"/>
-                        <defs>
-                            <linearGradient id="foot_glow" x1="10" y1="14" x2="40" y2="38" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#D97706"/>
-                                <stop offset="1" stop-color="#F59E0B"/>
-                            </linearGradient>
-                            <radialGradient id="foot_bulb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(25 27) rotate(90) scale(10)">
-                                <stop stop-color="#F59E0B"/>
-                                <stop offset="1" stop-color="#D97706"/>
-                            </radialGradient>
-                        </defs>
-                    </svg>
-                        <span class="fs-4 fw-bolder mb-0" style="letter-spacing: -0.5px; font-family: 'Cormorant Garamond', serif; color: var(--sunflower-yellow);">
-                            Lumina<span style="color: var(--sky-orange);">Drape</span>
+                    <a class="footer-logo" href="index.html">
+                        <span class="brand-icon-wrapper">
+                            <img src="assets/images/favicon.svg" alt="LuminaDrape" width="38" height="38">
+                        </span>
+                        <span class="brand-text-block">
+                            <span class="brand-title">Lumina<span class="brand-accent">Drape</span></span>
+                            <span class="brand-tagline">Lighting & Draping</span>
                         </span>
                     </a>
                     <p class="text-muted">Custom Event Lighting & Draping Design Company. Creating ambient, unforgettable visual atmospheres for weddings, galas, and corporate events.</p>

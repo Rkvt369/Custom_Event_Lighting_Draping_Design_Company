@@ -26,8 +26,12 @@ body[dir='rtl'] .text-end { text-align: left !important; }
 @media (min-width: 1200px) { body[dir='rtl'] .text-xl-end { text-align: left !important; } }
 @media (min-width: 1400px) { body[dir='rtl'] .text-xxl-end { text-align: left !important; } }
 
-body[dir='rtl'] .navbar-brand {
+body[dir='rtl'] .navbar-brand,
+body[dir='rtl'] .footer-logo {
     flex-direction: row-reverse;
+}
+body[dir='rtl'] .brand-text-block {
+    text-align: right;
 }
 
 body[dir='rtl'] .footer-links ul li a:hover {

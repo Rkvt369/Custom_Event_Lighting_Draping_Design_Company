@@ -130,8 +130,6 @@ body[data-theme='dark'] .accordion-button:not(.collapsed) {
 
 body[data-theme='dark'] .badge,
 body[data-theme='dark'] span.badge,
-body[data-theme='dark'] .badge.bg-warning,
-body[data-theme='dark'] .badge.bg-warning.text-dark,
 body[data-theme='dark'] .badge-warning,
 body[data-theme='dark'] header .badge,
 body[data-theme='dark'] .hero-section .badge {
@@ -145,8 +143,19 @@ body[data-theme='dark'] .hero-section .badge {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
 }
 
-body[data-theme='dark'] .badge.text-dark,
-body[data-theme='dark'] .text-dark.badge {
+body[data-theme='dark'] .badge.bg-warning,
+body[data-theme='dark'] .badge.bg-warning.text-dark,
+body[data-theme='dark'] .badge-pill-warning {
+    background: #f59e0b !important;
+    background-color: #f59e0b !important;
+    color: #0b0d14 !important;
+    border: 1px solid #fbbf24 !important;
+    font-weight: 800 !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+body[data-theme='dark'] .badge.text-dark:not(.bg-warning),
+body[data-theme='dark'] .text-dark.badge:not(.bg-warning) {
     color: #fbbf24 !important;
 }
 
@@ -160,13 +169,16 @@ body[data-theme='dark'] .vibe-card:hover .vibe-tag {
     background: rgba(0,0,0,0.05);
 }
 
-body[data-theme='dark'] .navbar-brand,
-body[data-theme='dark'] .footer-logo,
-body[data-theme='dark'] .navbar-brand:hover,
-body[data-theme='dark'] .footer-logo:hover,
-body[data-theme='dark'] .navbar-brand span,
-body[data-theme='dark'] .footer-logo span {
-    color: var(--sky-orange) !important;
+body[data-theme='dark'] .brand-title {
+    color: #fef8ee !important;
+}
+
+body[data-theme='dark'] .brand-accent {
+    color: var(--sunflower-yellow) !important;
+}
+
+body[data-theme='dark'] .brand-tagline {
+    color: #a8a29e !important;
 }
 
 /* Zone Page Process Section Fixes */

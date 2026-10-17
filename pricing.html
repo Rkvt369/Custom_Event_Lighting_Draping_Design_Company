@@ -150,27 +150,14 @@
     <!-- Navbar -->
     <nav class="navbar navbar-expand-xl navbar-custom">
         <div class="container">
-            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html" style="text-decoration: none;">
-                <svg width="38" height="38" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="25" cy="25" r="23" fill="#0B0D14" stroke="#D97706" stroke-width="2"/>
-                    <path d="M10 14C18 22 32 22 40 14" stroke="url(#nav_glow)" stroke-width="3" stroke-linecap="round"/>
-                    <path d="M25 8V18" stroke="#F59E0B" stroke-width="2"/>
-                    <circle cx="25" cy="27" r="9" fill="url(#nav_bulb)"/>
-                    <path d="M21 27L25 21L29 27" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    <circle cx="25" cy="27" r="3" fill="#FFFFFF"/>
-                    <path d="M12 38C18 34 32 34 38 38" stroke="url(#nav_glow)" stroke-width="2" stroke-linecap="round"/>
-                    <defs>
-                        <linearGradient id="nav_glow" x1="10" y1="14" x2="40" y2="38" gradientUnits="userSpaceOnUse">
-                            <stop stop-color="#D97706"/>
-                            <stop offset="1" stop-color="#F59E0B"/>
-                        </linearGradient>
-                        <radialGradient id="nav_bulb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(25 27) rotate(90) scale(10)">
-                            <stop stop-color="#F59E0B"/>
-                            <stop offset="1" stop-color="#D97706"/>
-                        </radialGradient>
-                    </defs>
-                </svg>
-                <span class="fs-4 fw-bolder mb-0" style="color: var(--sunflower-yellow); letter-spacing: -0.5px; font-family: 'Cormorant Garamond', Georgia, serif;">Lumina<span style="color: var(--sky-orange);">Drape</span></span>
+            <a class="navbar-brand" href="index.html">
+                <span class="brand-icon-wrapper">
+                    <img src="assets/images/favicon.svg" alt="LuminaDrape Luxury Event Lighting & Draping" width="40" height="40">
+                </span>
+                <span class="brand-text-block">
+                    <span class="brand-title">Lumina<span class="brand-accent">Drape</span></span>
+                    <span class="brand-tagline">Lighting & Draping</span>
+                </span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
@@ -200,7 +187,7 @@
     </nav>
 
     <!-- Header -->
-    <header class="section-padding text-center position-relative" style="background: url('assets/images/12.png') center/cover no-repeat; min-height: 420px; display: flex; align-items: center;">
+    <header class="section-padding text-center position-relative" style="background: url('assets/images/n18.jpg') center/cover no-repeat;">
         <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(11, 13, 20, 0.82);"></div>
         <div class="container position-relative z-1">
             <span class="badge bg-warning text-dark mb-3 px-4 py-2 rounded-pill font-monospace fw-bold text-uppercase" style="letter-spacing: 1.5px;">Pricing Guide & Tiers</span>
@@ -228,7 +215,7 @@
                             <li class="mb-2 opacity-50"><i class="bi bi-x me-2"></i> Ceiling Sheer Draping Canopy</li>
                             <li class="mb-2 opacity-50"><i class="bi bi-x me-2"></i> Crystal Chandelier Rental</li>
                         </ul>
-                        <a href="quote.html" class="btn btn-project btn-outline-fest w-100 rounded-pill py-3 fw-bold mt-auto">Enquire Essential</a>
+                        <a href="quote.html" class="btn btn-project btn-outline-fest w-100 rounded-pill fw-bold mt-auto">Enquire Essential</a>
                     </div>
                 </div>
                 
@@ -248,7 +235,7 @@
                             <li class="mb-2"><i class="bi bi-check2-circle me-2" style="color: var(--sunflower-yellow);"></i> Dedicated On-Site Lighting Technician</li>
                             <li class="mb-2 opacity-50"><i class="bi bi-x me-2"></i> Multi-Chandelier Array & Trussing</li>
                         </ul>
-                        <a href="quote.html" class="btn btn-project btn-primary-fest w-100 rounded-pill py-3 fw-bold shadow mt-auto">Book Grand Ballroom</a>
+                        <a href="quote.html" class="btn btn-project btn-primary-fest w-100 rounded-pill fw-bold shadow mt-auto">Book Grand Ballroom</a>
                     </div>
                 </div>
                 
@@ -267,90 +254,359 @@
                             <li class="mb-2"><i class="bi bi-check2 me-2" style="color: var(--sunflower-yellow);"></i> Custom Monogram Gobo Projection</li>
                             <li class="mb-2"><i class="bi bi-check2 me-2" style="color: var(--sunflower-yellow);"></i> Pin-Spotting on 15 Centerpieces</li>
                         </ul>
-                        <a href="quote.html" class="btn btn-project btn-outline-fest w-100 rounded-pill py-3 fw-bold mt-auto">Request Royal Consultation</a>
+                        <a href="quote.html" class="btn btn-project btn-outline-fest w-100 rounded-pill fw-bold mt-auto">Request Royal Consultation</a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Unique Section 1: Trusted Hardware Brands (Image Cards) -->
-    <section id="premium-materials" class="section-padding overflow-hidden">
+    <!-- Detailed Package Inclusions Comparison Matrix -->
+    <section class="section-padding" style="background: var(--secondary-bg); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
         <div class="container">
             <div class="section-title text-center mb-5">
-                <span style="color: var(--sunflower-yellow);">Equipment Standards</span>
-                <h2 class="display-5 fw-bolder text-main">Brands & Fixtures We Use</h2>
-                <p class="text-muted lead mt-3">We partner exclusively with certified lighting and drapery manufacturers to guarantee flawless safety & light output.</p>
+                <span class="badge bg-warning text-dark px-3 py-2 rounded-pill font-monospace text-uppercase mb-2" style="letter-spacing: 1.5px;">Side-By-Side Comparison</span>
+                <h2 class="display-5 fw-bolder text-main">Package Inclusions & Feature Breakdown</h2>
+                <p class="text-muted lead mt-2 mx-auto" style="max-width: 720px;">Compare what is included in each lighting & draping tier to find the perfect fit for your venue architecture and event scale.</p>
+            </div>
+
+            <div class="table-responsive rounded-4 shadow-sm border" style="background: var(--card-bg); border-color: var(--border-color) !important;">
+                <table class="table table-hover align-middle mb-0 text-center" style="color: var(--text-main);">
+                    <thead style="background: rgba(245, 158, 11, 0.08); border-bottom: 2px solid var(--sunflower-yellow);">
+                        <tr>
+                            <th scope="col" class="text-start p-4 fs-5" style="width: 34%;">Service Feature / Equipment</th>
+                            <th scope="col" class="p-4 fs-5" style="width: 22%;">Essential Glow <br><small class="text-warning fw-normal font-monospace fs-6">$850</small></th>
+                            <th scope="col" class="p-4 fs-5" style="width: 22%; background: rgba(245, 158, 11, 0.12);">Grand Ballroom <br><small class="text-warning fw-bold font-monospace fs-6">$1,850 (Popular)</small></th>
+                            <th scope="col" class="p-4 fs-5" style="width: 22%;">Royal Gala <br><small class="text-warning fw-normal font-monospace fs-6">$3,450</small></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="text-start p-3 ps-4 fw-bold">Wireless RGBAW Uplighting Fixtures</td>
+                            <td class="p-3 text-muted">12 Fixtures</td>
+                            <td class="p-3 fw-bold text-main" style="background: rgba(245, 158, 11, 0.04);">24 Fixtures</td>
+                            <td class="p-3 text-warning fw-bold">36+ Fixtures (Full Wash)</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start p-3 ps-4 fw-bold">Ceiling Fabric Draping Canopy</td>
+                            <td class="p-3 text-muted"><i class="bi bi-dash fs-4 opacity-50"></i></td>
+                            <td class="p-3 fw-bold" style="background: rgba(245, 158, 11, 0.04);"><i class="bi bi-check-circle-fill text-warning fs-5"></i> Sheer Chiffon Canopy</td>
+                            <td class="p-3 text-warning fw-bold"><i class="bi bi-check-circle-fill text-warning fs-5"></i> Multi-Swag Silk & Fairy Lights</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start p-3 ps-4 fw-bold">Crystal Statement Chandeliers</td>
+                            <td class="p-3 text-muted"><i class="bi bi-dash fs-4 opacity-50"></i></td>
+                            <td class="p-3 fw-bold" style="background: rgba(245, 158, 11, 0.04);">1 Vintage Centerpiece</td>
+                            <td class="p-3 text-warning fw-bold">3 Statement Chandeliers</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start p-3 ps-4 fw-bold">Head Table & Cake Pin-Spotting</td>
+                            <td class="p-3 text-muted">Head Table Only</td>
+                            <td class="p-3 fw-bold" style="background: rgba(245, 158, 11, 0.04);">Head Table + Cake</td>
+                            <td class="p-3 text-warning fw-bold">15 Centerpiece Pin-Spots</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start p-3 ps-4 fw-bold">Custom Monogram Dancefloor Gobo</td>
+                            <td class="p-3 text-muted"><i class="bi bi-dash fs-4 opacity-50"></i></td>
+                            <td class="p-3 text-muted" style="background: rgba(245, 158, 11, 0.04);">Available as Add-On</td>
+                            <td class="p-3 text-warning fw-bold"><i class="bi bi-check-circle-fill text-warning fs-5"></i> Laser-Cut Glass Gobo</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start p-3 ps-4 fw-bold">Dedicated On-Site Lighting Technician</td>
+                            <td class="p-3 text-muted">Delivery & Tuning Only</td>
+                            <td class="p-3 fw-bold" style="background: rgba(245, 158, 11, 0.04);"><i class="bi bi-check-circle-fill text-warning fs-5"></i> On-Site Active Control</td>
+                            <td class="p-3 text-warning fw-bold"><i class="bi bi-check-circle-fill text-warning fs-5"></i> Dedicated Lead Crew (All Night)</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start p-3 ps-4 fw-bold">Live Reception Cue Transitions (Dinner to Dance)</td>
+                            <td class="p-3 text-muted"><i class="bi bi-dash fs-4 opacity-50"></i></td>
+                            <td class="p-3 fw-bold" style="background: rgba(245, 158, 11, 0.04);"><i class="bi bi-check-circle-fill text-warning fs-5"></i> Wireless DMX Dimming</td>
+                            <td class="p-3 text-warning fw-bold"><i class="bi bi-check-circle-fill text-warning fs-5"></i> Dynamic Sound-Active Shows</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start p-3 ps-4 fw-bold">White-Glove Setup & Midnight Teardown</td>
+                            <td class="p-3 text-success fw-bold"><i class="bi bi-check-circle-fill fs-5"></i> Included</td>
+                            <td class="p-3 text-success fw-bold" style="background: rgba(245, 158, 11, 0.04);"><i class="bi bi-check-circle-fill fs-5"></i> Included</td>
+                            <td class="p-3 text-success fw-bold"><i class="bi bi-check-circle-fill fs-5"></i> Priority Early Load-in Included</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start p-4 ps-4"></td>
+                            <td class="p-4"><a href="quote.html" class="btn btn-sm btn-project btn-outline-fest rounded-pill px-3 py-2 w-100">Select Essential</a></td>
+                            <td class="p-4" style="background: rgba(245, 158, 11, 0.08);"><a href="quote.html" class="btn btn-sm btn-project btn-primary-fest rounded-pill px-3 py-2 w-100 fw-bold shadow">Select Grand Ballroom</a></td>
+                            <td class="p-4"><a href="quote.html" class="btn btn-sm btn-project btn-outline-fest rounded-pill px-3 py-2 w-100">Select Royal Gala</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Options & A-La-Carte Add-Ons Section -->
+    <section class="section-padding position-relative" style="background: var(--card-bg);">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <span class="badge bg-warning text-dark px-3 py-2 rounded-pill font-monospace text-uppercase mb-2" style="letter-spacing: 1.5px;">Custom Additions</span>
+                <h2 class="display-5 fw-bolder text-main">A-La-Carte Equipment & Design Options</h2>
+                <p class="text-muted lead mt-2 mx-auto" style="max-width: 680px;">Customize any base package with statement focal points, outdoor enhancements, and atmospheric effects.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Option 1: Outdoor Festoon -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="p-4 rounded-4 border h-100 d-flex flex-column" style="background: var(--secondary-bg); border-color: var(--border-color) !important;">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark font-monospace fw-bold">OUTDOOR SPACES</span>
+                            <span class="fw-bold font-monospace text-warning fs-5">+$400</span>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2" style="font-family: var(--font-heading);">Vintage Bistro Festoon Strings</h4>
+                        <p class="text-muted small flex-grow-1">Commercial-grade warm Edison filament bulb strings hung with structural aluminum poles for cocktail patios and garden terraces.</p>
+                        <div class="pt-3 border-top mt-auto" style="border-color: var(--border-color) !important;">
+                            <small class="text-muted">Includes dimmer control & weatherproofing</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Option 2: Custom Monogram Gobo -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="p-4 rounded-4 border h-100 d-flex flex-column" style="background: var(--secondary-bg); border-color: var(--border-color) !important;">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark font-monospace fw-bold">BRANDING & MONOGRAM</span>
+                            <span class="fw-bold font-monospace text-warning fs-5">+$300</span>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2" style="font-family: var(--font-heading);">Laser-Etched Monogram Gobo</h4>
+                        <p class="text-muted small flex-grow-1">High-definition glass optics projecting custom couple initials, corporate emblems, or crests on dance floors or historic stone walls.</p>
+                        <div class="pt-3 border-top mt-auto" style="border-color: var(--border-color) !important;">
+                            <small class="text-muted">Custom artwork design proof included</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Option 3: Additional Chandeliers -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="p-4 rounded-4 border h-100 d-flex flex-column" style="background: var(--secondary-bg); border-color: var(--border-color) !important;">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark font-monospace fw-bold">CHANDELIER ACCENTS</span>
+                            <span class="fw-bold font-monospace text-warning fs-5">+$450 / unit</span>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2" style="font-family: var(--font-heading);">Crystal Chandelier Add-On</h4>
+                        <p class="text-muted small flex-grow-1">Handcrafted Austrian crystal chandeliers rigged with certified aircraft safety cables, dimmers, and custom swagging hardware.</p>
+                        <div class="pt-3 border-top mt-auto" style="border-color: var(--border-color) !important;">
+                            <small class="text-muted">Available in 3ft, 4.5ft, and 6ft diameters</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Option 4: Floral Pin-Spot Array -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="p-4 rounded-4 border h-100 d-flex flex-column" style="background: var(--secondary-bg); border-color: var(--border-color) !important;">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark font-monospace fw-bold">TABLE HIGHLIGHTS</span>
+                            <span class="fw-bold font-monospace text-warning fs-5">+$350 (10 Tables)</span>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2" style="font-family: var(--font-heading);">Precision Pin-Spotting Array</h4>
+                        <p class="text-muted small flex-grow-1">Narrow 4-degree warm white magnetic micro-spots that make floral centerpieces and dessert tables pop in photographs without spilling light on guest seats.</p>
+                        <div class="pt-3 border-top mt-auto" style="border-color: var(--border-color) !important;">
+                            <small class="text-muted">High CRI 95+ warm daylight LED</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Option 5: Fairy Light Canopy -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="p-4 rounded-4 border h-100 d-flex flex-column" style="background: var(--secondary-bg); border-color: var(--border-color) !important;">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark font-monospace fw-bold">CEILING GLOW</span>
+                            <span class="fw-bold font-monospace text-warning fs-5">+$550</span>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2" style="font-family: var(--font-heading);">Starlight Fairy Light Canopy</h4>
+                        <p class="text-muted small flex-grow-1">Dense warm micro-LED twinkle light curtain intertwined with ceiling drapery to create a romantic starry night ceiling illusion.</p>
+                        <div class="pt-3 border-top mt-auto" style="border-color: var(--border-color) !important;">
+                            <small class="text-muted">Over 1,500 linear feet of ambient glow</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Option 6: Velvet Backdrop Wall -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="p-4 rounded-4 border h-100 d-flex flex-column" style="background: var(--secondary-bg); border-color: var(--border-color) !important;">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark font-monospace fw-bold">FABRIC ARCHITECTURE</span>
+                            <span class="fw-bold font-monospace text-warning fs-5">+$600 (30ft Run)</span>
+                        </div>
+                        <h4 class="fw-bold text-main mb-2" style="font-family: var(--font-heading);">Heavyweight Velvet Room Wrap</h4>
+                        <p class="text-muted small flex-grow-1">Floor-to-ceiling opaque velvet pipe-and-drape mask that conceals plain venue walls, exits, and storage spaces for total atmosphere immersion.</p>
+                        <div class="pt-3 border-top mt-auto" style="border-color: var(--border-color) !important;">
+                            <small class="text-muted">NFPA 701 fire rated (Black, Champagne, Ivory)</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="quote.html" class="btn btn-project btn-primary-fest rounded-pill fw-bold">Create Custom Package Quote <i class="bi bi-arrow-right ms-2"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unique Section 1: Trusted Hardware Brands (Modern Equipment Standards) -->
+    <section id="premium-materials" class="section-padding overflow-hidden position-relative" style="background: var(--card-bg);">
+        <div class="position-absolute top-50 start-50 translate-middle" style="width: 700px; height: 350px; background: radial-gradient(circle, rgba(217, 119, 6, 0.05) 0%, transparent 70%); pointer-events: none;"></div>
+
+        <div class="container position-relative z-1">
+            <div class="section-title text-center mb-5">
+                <span class="badge bg-warning text-dark px-3 py-2 rounded-pill font-monospace text-uppercase mb-3" style="letter-spacing: 1.5px;">Tour-Grade Hardware</span>
+                <h2 class="display-5 fw-bolder text-main">Equipment Standards & Trusted Fixtures</h2>
+                <p class="text-muted lead mt-2 mx-auto" style="max-width: 700px;">We exclusively invest in industry-certified lighting fixtures and flame-retardant drapery to guarantee camera-friendly output, precise color rendering, and venue compliance.</p>
             </div>
             
             <div class="row g-4 mt-2">
-                <!-- Brand Card 1 -->
-                <div class="col-md-6">
-                    <div class="brand-image-card position-relative rounded-4 overflow-hidden shadow-sm h-100">
-                        <img src="assets/images/13.png" class="w-100 h-100 object-fit-cover position-absolute top-0 start-0" alt="Chauvet Professional">
-                        <div class="brand-gradient-overlay position-absolute w-100 h-100 top-0 start-0"></div>
-                        <div class="position-relative p-4 p-xl-5 d-flex flex-column justify-content-end h-100" style="z-index: 2;">
-                            <div class="d-flex justify-content-between align-items-end">
-                                <div>
-                                    <h3 class="text-white fw-bolder mb-2" style="font-family: var(--font-heading);">Chauvet Professional LED</h3>
-                                    <p class="text-light opacity-75 mb-0">High-CRI RGBAW wireless LED fixtures for flicker-free, rich warm amber and vibrant wall washes.</p>
+                <!-- Brand Standard 1: Chauvet Professional -->
+                <div class="col-lg-6">
+                    <div class="equipment-standard-card rounded-4 p-4 p-md-5 h-100 border position-relative overflow-hidden" style="background: var(--secondary-bg); border-color: var(--border-color) !important; transition: all 0.35s ease;">
+                        <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-between gap-3 mb-4">
+                            <div>
+                                <span class="badge bg-warning text-dark font-monospace fw-bold px-3 py-1 rounded-pill mb-2">WIRELESS ARCHITECTURAL WASH</span>
+                                <h3 class="text-main fw-bold mb-0" style="font-family: var(--font-heading);">Chauvet Professional</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-pill small border border-warning text-warning fw-semibold">CRI 95+ True-Tone</span>
+                        </div>
+                        
+                        <div class="row g-4 align-items-center mb-4">
+                            <div class="col-sm-5">
+                                <div class="rounded-4 overflow-hidden shadow-sm position-relative" style="height: 180px;">
+                                    <img src="assets/images/n19.jpg" class="w-100 h-100 object-fit-cover" alt="Chauvet Professional LED">
+                                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(180deg, transparent 50%, rgba(11,13,20,0.7) 100%);"></div>
                                 </div>
                             </div>
+                            <div class="col-sm-7">
+                                <p class="text-muted small mb-3">High-CRI RGBAW wireless LED battery fixtures delivering flicker-free, deep warm amber tones, crisp whites, and smooth color mixing for photography.</p>
+                                <ul class="list-unstyled small text-main opacity-90 mb-0">
+                                    <li class="mb-1"><i class="bi bi-check2-circle text-warning me-2"></i> 20-hour wireless lithium runtime</li>
+                                    <li class="mb-1"><i class="bi bi-check2-circle text-warning me-2"></i> 1,000Hz PWM for flicker-free 4K video</li>
+                                    <li><i class="bi bi-check2-circle text-warning me-2"></i> IP65 water-resistant outdoor rating</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="pt-3 border-top d-flex flex-wrap justify-content-between align-items-center gap-2" style="border-color: var(--border-color) !important;">
+                            <span class="small text-muted"><i class="bi bi-shield-check text-warning me-1"></i> UL Listed Venue Compliant</span>
+                            <span class="small fw-semibold text-warning">Perimeter Uplighting & Wall Washes</span>
                         </div>
                     </div>
                 </div>
-                <!-- Brand Card 2 -->
-                <div class="col-md-6">
-                    <div class="brand-image-card position-relative rounded-4 overflow-hidden shadow-sm h-100">
-                        <img src="assets/images/14.png" class="w-100 h-100 object-fit-cover position-absolute top-0 start-0" alt="Rose Brand Fabrics">
-                        <div class="brand-gradient-overlay position-absolute w-100 h-100 top-0 start-0"></div>
-                        <div class="position-relative p-4 p-xl-5 d-flex flex-column justify-content-end h-100" style="z-index: 2;">
-                            <div class="d-flex justify-content-between align-items-end">
-                                <div>
-                                    <h3 class="text-white fw-bolder mb-2" style="font-family: var(--font-heading);">Rose Brand Flame-Retardant Fabrics</h3>
-                                    <p class="text-light opacity-75 mb-0">Certified IFR sheer chiffon, satin, and heavy velvet drapes compliant with NFPA 701 venue fire safety.</p>
+
+                <!-- Brand Standard 2: Rose Brand Fabrics -->
+                <div class="col-lg-6">
+                    <div class="equipment-standard-card rounded-4 p-4 p-md-5 h-100 border position-relative overflow-hidden" style="background: var(--secondary-bg); border-color: var(--border-color) !important; transition: all 0.35s ease;">
+                        <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-between gap-3 mb-4">
+                            <div>
+                                <span class="badge bg-warning text-dark font-monospace fw-bold px-3 py-1 rounded-pill mb-2">CERTIFIED VENUE DRAPERY</span>
+                                <h3 class="text-main fw-bold mb-0" style="font-family: var(--font-heading);">Rose Brand Fabrics</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-pill small border border-warning text-warning fw-semibold">NFPA 701 Certified</span>
+                        </div>
+                        
+                        <div class="row g-4 align-items-center mb-4">
+                            <div class="col-sm-5">
+                                <div class="rounded-4 overflow-hidden shadow-sm position-relative" style="height: 180px;">
+                                    <img src="assets/images/n20.jpg" class="w-100 h-100 object-fit-cover" alt="Rose Brand Fabrics">
+                                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(180deg, transparent 50%, rgba(11,13,20,0.7) 100%);"></div>
                                 </div>
                             </div>
+                            <div class="col-sm-7">
+                                <p class="text-muted small mb-3">Inherently Flame-Retardant (IFR) sheer chiffon, matte satin, and heavyweight acoustic velvets required by luxury hotel ballrooms and fire marshals.</p>
+                                <ul class="list-unstyled small text-main opacity-90 mb-0">
+                                    <li class="mb-1"><i class="bi bi-check2-circle text-warning me-2"></i> NFPA 701 & California Fire Marshal seal</li>
+                                    <li class="mb-1"><i class="bi bi-check2-circle text-warning me-2"></i> Custom tailored hems & acoustic dampening</li>
+                                    <li><i class="bi bi-check2-circle text-warning me-2"></i> Heavy pipe-and-base safety rigging</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="pt-3 border-top d-flex flex-wrap justify-content-between align-items-center gap-2" style="border-color: var(--border-color) !important;">
+                            <span class="small text-muted"><i class="bi bi-file-earmark-check text-warning me-1"></i> Fire Certificate Included With Every Setup</span>
+                            <span class="small fw-semibold text-warning">Ceiling Canopies & Backdrops</span>
                         </div>
                     </div>
                 </div>
-                <!-- Brand Card 3 -->
-                <div class="col-md-6">
-                    <div class="brand-image-card position-relative rounded-4 overflow-hidden shadow-sm h-100">
-                        <img src="assets/images/15.png" class="w-100 h-100 object-fit-cover position-absolute top-0 start-0" alt="Schönbek Crystal Chandeliers">
-                        <div class="brand-gradient-overlay position-absolute w-100 h-100 top-0 start-0"></div>
-                        <div class="position-relative p-4 p-xl-5 d-flex flex-column justify-content-end h-100" style="z-index: 2;">
-                            <div class="d-flex justify-content-between align-items-end">
-                                <div>
-                                    <h3 class="text-white fw-bolder mb-2" style="font-family: var(--font-heading);">Schönbek Vintage Crystal Chandeliers</h3>
-                                    <p class="text-light opacity-75 mb-0">Hand-cut crystal and vintage brass chandeliers engineered for safe overhead rigging and warm glow.</p>
+
+                <!-- Brand Standard 3: Schönbek Chandeliers -->
+                <div class="col-lg-6">
+                    <div class="equipment-standard-card rounded-4 p-4 p-md-5 h-100 border position-relative overflow-hidden" style="background: var(--secondary-bg); border-color: var(--border-color) !important; transition: all 0.35s ease;">
+                        <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-between gap-3 mb-4">
+                            <div>
+                                <span class="badge bg-warning text-dark font-monospace fw-bold px-3 py-1 rounded-pill mb-2">HAND-CUT CRYSTAL RIGGING</span>
+                                <h3 class="text-main fw-bold mb-0" style="font-family: var(--font-heading);">Schönbek Crystal</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-pill small border border-warning text-warning fw-semibold">10:1 Safety Factor</span>
+                        </div>
+                        
+                        <div class="row g-4 align-items-center mb-4">
+                            <div class="col-sm-5">
+                                <div class="rounded-4 overflow-hidden shadow-sm position-relative" style="height: 180px;">
+                                    <img src="assets/images/n21.jpg" class="w-100 h-100 object-fit-cover" alt="Schönbek Crystal Chandeliers">
+                                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(180deg, transparent 50%, rgba(11,13,20,0.7) 100%);"></div>
                                 </div>
                             </div>
+                            <div class="col-sm-7">
+                                <p class="text-muted small mb-3">Authentic hand-faceted Austrian crystal and brass vintage chandeliers engineered with certified overhead rigging brackets and warm dimming curves.</p>
+                                <ul class="list-unstyled small text-main opacity-90 mb-0">
+                                    <li class="mb-1"><i class="bi bi-check2-circle text-warning me-2"></i> Dual-point steel aircraft safety cables</li>
+                                    <li class="mb-1"><i class="bi bi-check2-circle text-warning me-2"></i> Warm 2700K incandescent filament ambiance</li>
+                                    <li><i class="bi bi-check2-circle text-warning me-2"></i> Wireless remote master dimming</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="pt-3 border-top d-flex flex-wrap justify-content-between align-items-center gap-2" style="border-color: var(--border-color) !important;">
+                            <span class="small text-muted"><i class="bi bi-shield-shaded text-warning me-1"></i> Certified Riggers On-Site</span>
+                            <span class="small fw-semibold text-warning">Dance Floor & Head Table Crowns</span>
                         </div>
                     </div>
                 </div>
-                <!-- Brand Card 4 -->
-                <div class="col-md-6">
-                    <div class="brand-image-card position-relative rounded-4 overflow-hidden shadow-sm h-100">
-                        <img src="assets/images/16.png" class="w-100 h-100 object-fit-cover position-absolute top-0 start-0" alt="Astera Wireless DMX">
-                        <div class="brand-gradient-overlay position-absolute w-100 h-100 top-0 start-0"></div>
-                        <div class="position-relative p-4 p-xl-5 d-flex flex-column justify-content-end h-100" style="z-index: 2;">
-                            <div class="d-flex justify-content-between align-items-end">
-                                <div>
-                                    <h3 class="text-white fw-bolder mb-2" style="font-family: var(--font-heading);">Astera Wireless Smart DMX</h3>
-                                    <p class="text-light opacity-75 mb-0">Battery-powered smart lighting tubes & pin-spots with instant wireless app scene programming.</p>
+
+                <!-- Brand Standard 4: Astera Wireless DMX -->
+                <div class="col-lg-6">
+                    <div class="equipment-standard-card rounded-4 p-4 p-md-5 h-100 border position-relative overflow-hidden" style="background: var(--secondary-bg); border-color: var(--border-color) !important; transition: all 0.35s ease;">
+                        <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-between gap-3 mb-4">
+                            <div>
+                                <span class="badge bg-warning text-dark font-monospace fw-bold px-3 py-1 rounded-pill mb-2">SMART WIRELESS DMX CONTROL</span>
+                                <h3 class="text-main fw-bold mb-0" style="font-family: var(--font-heading);">Astera Wireless Tech</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-pill small border border-warning text-warning fw-semibold">CRMX by LumenRadio</span>
+                        </div>
+                        
+                        <div class="row g-4 align-items-center mb-4">
+                            <div class="col-sm-5">
+                                <div class="rounded-4 overflow-hidden shadow-sm position-relative" style="height: 180px;">
+                                    <img src="assets/images/n22.jpg" class="w-100 h-100 object-fit-cover" alt="Astera Wireless DMX">
+                                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(180deg, transparent 50%, rgba(11,13,20,0.7) 100%);"></div>
                                 </div>
                             </div>
+                            <div class="col-sm-7">
+                                <p class="text-muted small mb-3">Film-industry gold standard Titan and AX-series wireless fixtures with CRMX protocols for real-time live lighting transitions between dinner and dancing.</p>
+                                <ul class="list-unstyled small text-main opacity-90 mb-0">
+                                    <li class="mb-1"><i class="bi bi-check2-circle text-warning me-2"></i> 100% wireless zero-cable tripping hazard</li>
+                                    <li class="mb-1"><i class="bi bi-check2-circle text-warning me-2"></i> Instant tablet scene cues & color matching</li>
+                                    <li><i class="bi bi-check2-circle text-warning me-2"></i> Pinpoint spotlighting for floral centerpieces</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="pt-3 border-top d-flex flex-wrap justify-content-between align-items-center gap-2" style="border-color: var(--border-color) !important;">
+                            <span class="small text-muted"><i class="bi bi-wifi text-warning me-1"></i> 300m Stable Wireless Range</span>
+                            <span class="small fw-semibold text-warning">Live Lighting Scene Direction</span>
                         </div>
                     </div>
                 </div>
             </div>
             
             <style>
-                .brand-image-card { min-height: 350px; }
-                .brand-image-card img { transition: transform 0.6s ease; }
-                .brand-gradient-overlay { background: linear-gradient(to top, rgba(11,13,20,0.95) 0%, rgba(11,13,20,0.2) 100%); }
-                .brand-image-card:hover img { transform: scale(1.08); }
+                .equipment-standard-card:hover {
+                    transform: translateY(-5px);
+                    border-color: rgba(217, 119, 6, 0.4) !important;
+                    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3) !important;
+                }
             </style>
         </div>
     </section>
@@ -364,8 +620,8 @@
             </div>
             <div class="row justify-content-center">
                 <div class="col-lg-8">
-                    <div class="accordion accordion-flush shadow-sm rounded-4 overflow-hidden" id="pricingFAQ">
-                        <div class="accordion-item border-bottom">
+                    <div class="accordion accordion-flush shadow-sm rounded-4 overflow-hidden border" id="pricingFAQ" style="border-color: var(--border-color) !important; background: var(--card-bg);">
+                        <div class="accordion-item border-bottom" style="border-color: var(--border-color) !important;">
                             <h2 class="accordion-header">
                                 <button class="accordion-button fw-bold py-4" type="button" data-bs-toggle="collapse" data-bs-target="#f1">
                                     Is full setup and teardown included in the package price?
@@ -377,7 +633,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="accordion-item border-bottom">
+                        <div class="accordion-item border-bottom" style="border-color: var(--border-color) !important;">
                             <h2 class="accordion-header">
                                 <button class="accordion-button collapsed fw-bold py-4" type="button" data-bs-toggle="collapse" data-bs-target="#f2">
                                     Do your uplights require venue power outlets?
@@ -389,7 +645,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="accordion-item border-bottom">
+                        <div class="accordion-item border-bottom" style="border-color: var(--border-color) !important;">
                             <h2 class="accordion-header">
                                 <button class="accordion-button collapsed fw-bold py-4" type="button" data-bs-toggle="collapse" data-bs-target="#f3">
                                     Are your fabrics flame-retardant for venue safety guidelines?
@@ -401,7 +657,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="accordion-item">
+                        <div class="accordion-item border-0">
                             <h2 class="accordion-header">
                                 <button class="accordion-button collapsed fw-bold py-4" type="button" data-bs-toggle="collapse" data-bs-target="#f4">
                                     Can we change the light colors during the event?
@@ -424,28 +680,13 @@
         <div class="container">
             <div class="row g-5">
                 <div class="col-lg-4">
-                    <a class="footer-logo d-flex align-items-center gap-2 mb-3" href="index.html" style="text-decoration: none;">
-                        <svg width="36" height="36" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <circle cx="25" cy="25" r="23" fill="#0B0D14" stroke="#D97706" stroke-width="2"/>
-                        <path d="M10 14C18 22 32 22 40 14" stroke="url(#foot_glow)" stroke-width="3" stroke-linecap="round"/>
-                        <path d="M25 8V18" stroke="#F59E0B" stroke-width="2"/>
-                        <circle cx="25" cy="27" r="9" fill="url(#foot_bulb)"/>
-                        <path d="M21 27L25 21L29 27" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        <circle cx="25" cy="27" r="3" fill="#FFFFFF"/>
-                        <path d="M12 38C18 34 32 34 38 38" stroke="url(#foot_glow)" stroke-width="2" stroke-linecap="round"/>
-                        <defs>
-                            <linearGradient id="foot_glow" x1="10" y1="14" x2="40" y2="38" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#D97706"/>
-                                <stop offset="1" stop-color="#F59E0B"/>
-                            </linearGradient>
-                            <radialGradient id="foot_bulb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(25 27) rotate(90) scale(10)">
-                                <stop stop-color="#F59E0B"/>
-                                <stop offset="1" stop-color="#D97706"/>
-                            </radialGradient>
-                        </defs>
-                    </svg>
-                        <span class="fs-4 fw-bolder mb-0" style="letter-spacing: -0.5px; font-family: 'Cormorant Garamond', serif; color: var(--sunflower-yellow);">
-                            Lumina<span style="color: var(--sky-orange);">Drape</span>
+                    <a class="footer-logo" href="index.html">
+                        <span class="brand-icon-wrapper">
+                            <img src="assets/images/favicon.svg" alt="LuminaDrape" width="38" height="38">
+                        </span>
+                        <span class="brand-text-block">
+                            <span class="brand-title">Lumina<span class="brand-accent">Drape</span></span>
+                            <span class="brand-tagline">Lighting & Draping</span>
                         </span>
                     </a>
                     <p class="text-muted">Custom Event Lighting & Draping Design Company. Transforming venues with ambient uplighting, sheer fabric draping, and crystal chandelier rentals.</p>

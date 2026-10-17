@@ -70,10 +70,23 @@ a {
 
 
 
-/* Fix for content hidden behind fixed navbar on subpages */
-header.section-padding:first-of-type,
+/* Consistent Hero Section across Non-Home Subpages */
+header.section-padding:first-of-type {
+    min-height: 480px !important;
+    padding-top: 100px !important;
+    padding-bottom: 30px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+header.section-padding:first-of-type .container {
+    width: 100%;
+}
+
+/* Fix for content hidden behind fixed navbar when first element is a section (e.g. quote.html) */
 section.section-padding:first-of-type {
-    padding-top: 120px !important;
+    padding-top: 130px !important;
 }
 
 .nav-link {
@@ -103,112 +116,174 @@ section.section-padding:first-of-type {
 .navbar-brand,
 .navbar-brand:hover,
 .navbar-brand:focus {
-    font-weight: 800;
-    font-size: 1.5rem;
-    color: var(--sky-orange) !important;
+    font-weight: 700;
+    text-decoration: none;
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
 }
 
-.navbar-brand span {
-    color: var(--sky-orange) !important;
+.brand-icon-wrapper {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
-.navbar-brand i {
+.brand-icon-wrapper img {
+    display: block;
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+}
+
+.navbar-brand:hover .brand-icon-wrapper,
+.footer-logo:hover .brand-icon-wrapper {
+    transform: scale(1.04);
+    opacity: 0.95;
+}
+
+.brand-text-block {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.brand-title {
+    font-family: var(--font-heading);
+    font-size: 1.65rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--text-main);
+    display: flex;
+    align-items: baseline;
+    transition: color 0.3s ease;
+}
+
+.brand-title .brand-accent {
     color: var(--sunflower-yellow);
-    font-size: 1.8rem;
+    margin-left: 1px;
 }
 
-/* Button Styles */
-.btn-project {
-    padding: 0.8rem 2rem;
-    border-radius: 50px;
+.brand-tagline {
+    font-family: var(--font-main);
+    font-size: 0.6rem;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 1px;
-    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    border: none;
-    position: relative;
-    overflow: hidden;
-    z-index: 1;
+    letter-spacing: 2px;
+    color: var(--text-muted);
 }
 
-/* Unique Primary Button Shimmer & 3D Hover System */
+/* =========================================================
+   Unified Professional CTA System
+   Every CTA button across the entire website shares the EXACT
+   same dimensions, padding, corner radius, and typography
+   ========================================================= */
+.btn-project,
+.btn-primary-fest,
+.btn-primary,
+.btn-outline-fest:not(.nav-icon-btn),
+.btn-outline-light.btn-project,
+.navbar .btn-project,
+.navbar .btn-project.btn-sm,
+.btn.px-5.py-3,
+.btn.py-3 {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.55rem !important;
+    height: 48px !important;
+    min-height: 48px !important;
+    padding: 0 2rem !important;
+    border-radius: 50px !important;
+    font-size: 0.92rem !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.9px !important;
+    transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+    text-align: center !important;
+    vertical-align: middle !important;
+    white-space: nowrap !important;
+}
+
+/* Full-width CTAs (forms, pricing cards, footers) keep identical 48px height & pill geometry */
+.btn-project.w-100,
+.btn-primary-fest.w-100,
+.btn-outline-fest.w-100,
+.btn.w-100 {
+    height: 48px !important;
+    min-height: 48px !important;
+    padding: 0 1.5rem !important;
+    font-size: 0.92rem !important;
+    font-weight: 700 !important;
+    border-radius: 50px !important;
+}
+
+/* Secondary outline CTA styling on hero / dark surfaces */
+.btn-outline-light.btn-project {
+    background: transparent !important;
+    border: 1px solid rgba(255, 255, 255, 0.7) !important;
+    color: #ffffff !important;
+}
+
+.btn-outline-light.btn-project:hover {
+    background: #ffffff !important;
+    color: #1c1917 !important;
+    border-color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.25);
+}
+
+/* Clean & Elegant Primary Button Styling with Luxury Inverse Fill */
 .btn-primary-fest,
 .btn-primary {
-    background: linear-gradient(135deg, #d97706 0%, #b45309 50%, #ea580c 100%);
-    background-size: 200% 200%;
-    background-position: 0% 50%;
+    background: linear-gradient(135deg, #d97706 0%, #ea580c 100%);
     color: #ffffff !important;
-    box-shadow: 0 6px 20px rgba(217, 119, 6, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.35);
-    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid transparent !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden !important;
+    z-index: 1;
+    transition: color 0.35s ease, border-color 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease;
 }
 
-/* Angled Metallic Light Beam Sweep */
+/* Luxury Inverse Fill Layer: Smooth White/Cream slide-fill */
 .btn-primary-fest::before,
-.btn-primary::before,
-.btn-project::before {
+.btn-primary::before {
     content: '';
     position: absolute;
-    top: -20%;
-    left: -130%;
-    width: 70%;
-    height: 140%;
-    background: linear-gradient(
-        90deg,
-        transparent 0%,
-        rgba(255, 255, 255, 0.45) 50%,
-        transparent 100%
-    );
-    transform: skewX(-25deg);
-    transition: left 0.75s cubic-bezier(0.19, 1, 0.22, 1);
-    z-index: 2;
-    pointer-events: none;
-}
-
-/* Radial Glow Core Pulse */
-.btn-primary-fest::after,
-.btn-primary::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(circle at center, rgba(255, 255, 255, 0.4) 0%, transparent 70%);
-    opacity: 0;
-    transform: scale(0.3);
-    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-    z-index: 0;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #ffffff;
     border-radius: inherit;
-    pointer-events: none;
+    z-index: -1;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.38s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
-/* State-of-the-Art Hover Trigger */
+/* Hover: White Fill glides in, Text & Icons invert to rich Amber */
 .btn-primary-fest:hover,
-.btn-primary:hover,
-.btn-project:hover {
-    background-position: 100% 50%;
-    transform: translateY(-5px) scale(1.03);
-    box-shadow: 0 18px 40px rgba(217, 119, 6, 0.55), 0 0 30px rgba(245, 158, 11, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.6);
-    letter-spacing: 1.4px;
+.btn-primary:hover {
+    color: #b45309 !important;
+    border-color: #d97706 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25), 0 2px 8px rgba(217, 119, 6, 0.2);
 }
 
 .btn-primary-fest:hover::before,
-.btn-primary:hover::before,
-.btn-project:hover::before {
-    left: 150%;
-}
-
-.btn-primary-fest:hover::after,
-.btn-primary:hover::after {
-    opacity: 1;
-    transform: scale(1.8);
+.btn-primary:hover::before {
+    transform: scaleX(1);
 }
 
 .btn-primary-fest:active,
 .btn-primary:active,
 .btn-project:active {
-    transform: translateY(-2px) scale(0.99);
-    box-shadow: 0 8px 22px rgba(217, 119, 6, 0.4);
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 
 /* Dynamic Icon Motion on Hover */
@@ -216,13 +291,16 @@ section.section-padding:first-of-type {
 .btn-primary i,
 .btn-project i {
     display: inline-block;
-    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    transition: transform 0.3s ease, color 0.3s ease;
+    position: relative;
+    z-index: 2;
 }
 
 .btn-primary-fest:hover i,
 .btn-primary:hover i,
 .btn-project:hover i {
-    transform: translateX(5px) scale(1.2);
+    transform: translateX(4px);
+    color: #b45309 !important;
 }
 
 .btn-secondary-fest {
@@ -251,8 +329,8 @@ section.section-padding:first-of-type {
 }
 
 .nav-icon-btn {
-    width: 42px;
-    height: 42px;
+    width: 44px;
+    height: 44px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -394,22 +472,12 @@ footer {
 .footer-logo,
 .footer-logo:hover,
 .footer-logo:focus {
-    font-size: 1.5rem;
-    font-weight: 800;
+    font-weight: 700;
     margin-bottom: 1.5rem;
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 10px;
-    color: var(--sky-orange) !important;
-}
-
-.footer-logo span {
-    color: var(--sky-orange) !important;
-}
-
-.footer-logo i {
-    color: var(--sunflower-yellow);
-    font-size: 1.8rem;
+    gap: 12px;
+    text-decoration: none;
 }
 
 .footer-links h5 {
@@ -727,7 +795,11 @@ h3.text-info {
     color: #2e1202 !important;
 }
 
-/* Transformation Showcase Cards */
+/* Transformation Showcase Cards & Filter Items */
+.gallery-item {
+    transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1), transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
 .transformation-card {
     transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
